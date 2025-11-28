@@ -1,0 +1,5 @@
+{
+  "name": "Fontty",
+  "description": "A professional-grade tool for testing and analyzing Arabic variable and static fonts using OpenType.js features.",
+  "requestFramePermissions": []
+}

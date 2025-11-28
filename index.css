@@ -1,0 +1,92 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-body: #F5F7FA;
+  --bg-sidebar: #FFFFFF;
+  --text-main: #1A1A1A;
+  --text-muted: #666666;
+  --border-color: #E0E0E0;
+  --accent-green: #00D26A;
+  --pill-bg: #F0F2F5;
+  --pill-hover: #E4E6EB;
+  --pill-active: #1A1A1A;
+  --pill-text-active: #FFFFFF;
+  --align-group-bg: #F0F2F5;
+  --slider-track: #E0E0E0;
+  --ui-font: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    font-family: var(--ui-font);
+    overflow: hidden;
+  }
+}
+
+/* Custom Range Slider Styling */
+input[type=range] {
+  -webkit-appearance: none;
+  background: var(--slider-track);
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+  height: 4px;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--text-muted);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: transform 0.1s, border-color 0.1s;
+  margin-top: -7px; /* correct vertical alignment if needed, though flex usually handles it */
+}
+
+input[type=range]::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  border-color: var(--accent-green);
+}
+
+/* Hue Slider Gradient */
+.hue-slider-bg {
+  background: linear-gradient(to right, red 0%, #ff0 17%, lime 33%, cyan 50%, blue 66%, #f0f 83%, red 100%);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Utilities for original classes */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 8px;
+}
